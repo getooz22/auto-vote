@@ -21,6 +21,7 @@ function voterConfig() {
   return {
     headless: String(process.env.HEADLESS || 'false').toLowerCase() === 'true',
     captopiaApiKey: process.env.CAPTOPIA_API_KEY || '',
+    chromePath: process.env.CHROME_PATH || '',
     proxy: process.env.PROXY || '',
     captchaWaitMs: Number(process.env.CAPTCHA_WAIT_SECONDS || process.env.TURNSTILE_WAIT_SECONDS || 30) * 1000,
     screenshotOnFail: String(process.env.SCREENSHOT_ON_FAIL || 'true').toLowerCase() === 'true',
