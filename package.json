@@ -1,0 +1,1 @@
+{"dependencies":{"discord.js":"^14.16.3","dotenv":"^16.4.5","puppeteer-real-browser":"^1.4.0"},"description":"Bot Discord auto vote top.gg tiap 12 jam dengan solver captcha Captopia","main":"index.js","name":"discord-autovote-topgg","scripts":{"check":"node index.js --check","deploy":"node deploy-commands.js","start":"node index.js"},"type":"commonjs","version":"1.0.0"}
